@@ -3,10 +3,10 @@
 [Ss]lides/
 
 # Lab report template
-Lab/report_template*
-**/report_template*
-Lab/report_petruso_lorenzo_00140*
-**/report_petruso_lorenzo_00140*
+Lab/report_template.docx
+**/report_template.docx
+Lab/report_petruso_lorenzo_00140.docx
+**/report_petruso_lorenzo_00140.docx
 
 # macOS system files
 .DS_Store

@@ -29,9 +29,10 @@ Network-Security/
 │   ├── Lecture 03 - Wi-Fi Sec/
 │   │   ├── Task 1 - Crack the office Wi-Fi/
 │   │   └── Task 2 - Key reinstallation/
-│   └── Lecture 04 - IOT Security/
-│       ├── Task 1 - GATT log/
-│       └── Task 2 - Smart Lock/
+│   ├── Lecture 04 - IOT Security/
+│   │   ├── Task 1 - GATT log/
+│   │   └── Task 2 - Smart Lock/
+│   └── report_petruso_lorenzo_00140.pdf
 ├── .gitignore
 ├── LICENSE
 └── README.md
